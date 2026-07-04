@@ -1,0 +1,1 @@
+ALTER TABLE public.training_plan_schedule ADD COLUMN is_optional boolean NOT NULL DEFAULT false;

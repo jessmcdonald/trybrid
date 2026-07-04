@@ -1,0 +1,1 @@
+ALTER TABLE public.training_plan_weeks ADD COLUMN label text DEFAULT null;

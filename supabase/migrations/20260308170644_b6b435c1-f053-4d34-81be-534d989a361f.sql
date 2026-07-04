@@ -1,0 +1,1 @@
+ALTER TYPE public.goal_type ADD VALUE IF NOT EXISTS 'race';

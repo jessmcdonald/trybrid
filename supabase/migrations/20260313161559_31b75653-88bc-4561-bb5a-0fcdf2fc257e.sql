@@ -1,0 +1,1 @@
+ALTER TABLE public.triathlon_sessions ADD COLUMN workout_type text DEFAULT null;

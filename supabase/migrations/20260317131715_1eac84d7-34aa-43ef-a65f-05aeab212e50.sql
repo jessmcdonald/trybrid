@@ -1,0 +1,1 @@
+ALTER TABLE public.triathlon_sessions ADD COLUMN elevation_gain_m numeric DEFAULT 0;
